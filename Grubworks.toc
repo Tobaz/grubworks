@@ -1,0 +1,44 @@
+## Interface: 16001
+## Title: Grubworks
+## Notes: Finds profitable crafts from your Auctionator scans, and shops for the materials.
+## Author: Cody
+## Version: 0.39.1
+## Category: Auctions
+## IconTexture: Interface\AddOns\Grubworks\Icon.png
+## Dependencies: Auctionator
+## SavedVariables: GrubworksDB
+## SavedVariablesPerCharacter: GrubworksCharDB
+## AddonCompartmentFunc: Grubworks_OnCompartmentClick
+
+Data.lua
+Unpack.lua
+VendorData.lua
+RecipeData.lua
+SourceData.lua
+Pricing.lua
+Core.lua
+Voice.lua
+Depth.lua
+Scan.lua
+Profit.lua
+Trades.lua
+Sales.lua
+Inventory.lua
+Auctions.lua
+Shopping.lua
+Queue.lua
+Mail.lua
+Vendors.lua
+Sources.lua
+Merchant.lua
+Recipes.lua
+Tooltip.lua
+Layout.lua
+Templates.xml
+UI.lua
+Ticker.lua
+Materials.lua
+Cooldowns.lua
+Guide.lua
+Mini.lua
+MinimapButton.lua
